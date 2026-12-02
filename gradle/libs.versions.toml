@@ -1,8 +1,8 @@
 [versions]
 opensearchClient = "2.10.0"
-sykepengerGradlePlugins = "20261129.0010"
+sykepengerGradlePlugins = "20261202.0800"
 sykepengerLibs = "20261201.1521"
-tbd-libs = "20261201.1510"
+tbd-libs = "20261202.0840"
 
 [libraries]
 jackson-module-kotlin = { group = "tools.jackson.module", name = "jackson-module-kotlin" }
